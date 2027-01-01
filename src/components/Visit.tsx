@@ -23,14 +23,13 @@ export default function Visit() {
                   Book Your <span className="gold-text italic">Chair</span>
                 </h2>
                 <p className="mt-5 max-w-md text-base font-light leading-relaxed text-cream-400">
-                  Walk in or reserve ahead. Call or message to secure your slot
-                  — details below will be confirmed with the shop.
+                  Walk in or reserve ahead. Contact details are listed here.
                 </p>
 
                 <div className="mt-9 flex flex-wrap items-center gap-4">
                   <a href="#visit" className="btn-glass btn-shimmer">
                     <Phone className="h-4 w-4" strokeWidth={1.5} />
-                    Call to Book
+                    Book by Phone
                   </a>
                   <span className="placeholder-tag">{PLACEHOLDERS.phone}</span>
                 </div>
