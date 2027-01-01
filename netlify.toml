@@ -1,0 +1,13 @@
+# Netlify builds the site on its own servers from this repository.
+[build]
+  command = "npm ci && npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# Single-page site: every path serves the homepage shell.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
